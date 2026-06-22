@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" fill="none">
+  <!-- Camera body (snapshot metaphor) -->
+  <rect x="6" y="16" width="38" height="26" rx="4" stroke="#5D63F0" stroke-width="3" fill="white"/>
+  <!-- Camera bump -->
+  <path d="M18 16 L21 11 H29 L32 16" stroke="#5D63F0" stroke-width="3" stroke-linejoin="round" fill="white"/>
+  <!-- Lens -->
+  <circle cx="25" cy="29" r="8" stroke="#5D63F0" stroke-width="3" fill="white"/>
+  <circle cx="25" cy="29" r="3" fill="#5D63F0"/>
+  <!-- Shutter flash dot -->
+  <circle cx="38" cy="21" r="2" fill="#E53E3E"/>
+</svg>

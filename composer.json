@@ -1,0 +1,15 @@
+{
+  "name": "jainilnagar/ee-site-snapshot",
+  "description": "Generate read-only technical snapshots of an ExpressionEngine site for upgrades, migrations, audits, and handovers.",
+  "type": "expressionengine-addon",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Jainil Nagar",
+      "homepage": "https://github.com/jainilnagar"
+    }
+  ],
+  "require": {
+    "php": ">=8.0"
+  }
+}
